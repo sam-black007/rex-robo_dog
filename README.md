@@ -192,7 +192,6 @@ See `quad_ws/dev-notes/ros2-setup.txt` and `ros2-commands.txt` for a native ROS2
 | `quad_sensors` | IMU & foot-sensor handling |
 | `quad_output` | LED / NeoPixel output control |
 
-![Package sizes](docs/assets/package-stats.png)
 
 _Code size per package, counted in this repo (70 Python files in `quad_ws/src`; `quad_interfaces` defines messages only, hence 0 `.py`)._
 
