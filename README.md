@@ -253,20 +253,13 @@ rex-robo_dog/
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="100%">
 <a href="https://github.com/sam-black007"><img src="https://github.com/sam-black007.png" width="96" alt="Sam Joseph Thimothy"></a><br>
 <b><a href="https://github.com/sam-black007">Sam Joseph Thimothy</a></b><br>
 <b>Hardware · Electronics · Fabrication</b><br>
 Hardware Designing (CAD) team · Electronic team<br>
 3D Printing & Fabrication · Component Sourcing<br>
 <sub>Frame/PCB design work, board bring-up, printed parts, sourcing the BOM and getting rex walking.</sub>
-</td>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/VS-2b6cb0?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Vimaladhithyan S"><br>
-<b>Vimaladhithyan S</b><br>
-<b>Core Software Contributor</b><br>
-Robotics software · ROS2 packages<br>
-<sub>Largest contributor by commits (72) — ROS2 workspace, kinematics and control software.</sub>
 </td>
 </tr>
 </table>
