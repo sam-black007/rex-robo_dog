@@ -6,12 +6,20 @@
 [![Raspberry Pi](https://img.shields.io/badge/Pi-4%2F5-C51A4A?logo=raspberry-pi)](https://www.raspberrypi.com/)
 [![12-DOF](https://img.shields.io/badge/DOF-12-orange)](quad_ws/src/quad_main/)
 [![PCA9685](https://img.shields.io/badge/PWM-PCA9685-purple)](quad_ws/src/quad_motors/)
+[![Last commit](https://img.shields.io/github/last-commit/sam-black007/rex-robo_dog)](https://github.com/sam-black007/rex-robo_dog/commits)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/sam-black007/rex-robo_dog)](https://github.com/sam-black007/rex-robo_dog/graphs/commit-activity)
 
 > **Status:** 🟡 Development — Frame v2.2 is being tested and nearly ready for replication.
 
 A **12-DOF quadruped robot dog** running **ROS2 Humble in Docker** on a **Raspberry Pi 4/5**, teleoperated with a **PS4/PS5 controller**, walking with linked-leg inverse kinematics and Bezier-curve gaits — designed, printed, wired and sourced by our student team, and simulated in PyBullet before it ever touches the floor.
 
 **12 DOF · 8 ROS2 packages · 74 Python files · ≈186 mm wheelbase · 91 mm track · 4 walking demos**
+
+<p align="center">
+  <img src="assets/walking.gif" width="720" alt="REX quadruped robot dog walking — real demo GIF">
+</p>
+
+<p align="center"><em>REX walking — real hardware demo (more demos below).</em></p>
 
 ### Contents
 
@@ -77,6 +85,8 @@ flowchart TD
 
 End-to-end flow: **gamepad → `/joy` → commander + IK + Bezier gaits → `/joint_angles` → PCA9685 (I2C `0x40`) → 12 servos.** The same kinematics run in PyBullet, so you can tune a gait in simulation before risking hardware.
 
+![REX ROS 2 architecture diagram](docs/assets/ros2-architecture.png)
+
 ---
 
 ## Specs in pictures
@@ -88,6 +98,10 @@ End-to-end flow: **gamepad → `/joy` → commander + IK + Bezier gaits → `/jo
 ![Servo PWM specification](docs/assets/servo-pwm.png)
 
 *PCA9685 drive spec from `quad_motors`: I2C address `0x40`, 50 Hz (20 ms frame), 500 µs min / 2500 µs max pulse (DS3218SSG Pro), 12-bit counters — always run the calibration tool before walking.*
+
+![Servo channel map](docs/assets/servo-map.png)
+
+*Joint → PCA9685 PIN map from the calibrated `config/servo_parameters.yaml` (2026-02-01): right-side servos are inverted for mirrored mounting — handled in the calibration profile.*
 
 ---
 
