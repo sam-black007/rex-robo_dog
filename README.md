@@ -339,4 +339,4 @@ Building your own? We'd love to see it:
 
 ---
 
-⭐ **Star this repo** if rex inspired your build — and credit the upstream [spot_mini_mini](https://github.com/OpenQuadruped/spot_mini_mini) project that made it possible.
+Credit the upstream [spot_mini_mini](https://github.com/OpenQuadruped/spot_mini_mini) project that made it possible.
